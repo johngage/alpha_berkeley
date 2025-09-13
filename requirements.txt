@@ -10,7 +10,7 @@ podman==5.4.0.1
 podman-compose==1.4.0
 python-dotenv==1.1.0
 PyYAML==6.0.2
-requests==2.32.3
+requests==2.32.4
 urllib3==2.4.0
 websocket-client==1.7.0
 nbformat>=5.0.0
